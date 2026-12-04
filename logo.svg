@@ -1,0 +1,40 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 160 160"
+     role="img"
+     aria-labelledby="title">
+
+  <title id="title">Hataw Negosyo Prosperity Emblem</title>
+
+  <g stroke="#d8bd80"
+     fill="none"
+     stroke-width="3.5"
+     stroke-linejoin="round">
+
+    <circle cx="80" cy="80" r="70"/>
+
+    <circle cx="80" cy="80" r="63" stroke-width="1"/>
+
+    <path d="M80 23L137 80L80 137L23 80Z"/>
+
+    <path d="M48 48H112V112H48Z"/>
+
+    <path d="M80 23V48
+             M80 112V137
+             M23 80H48
+             M112 80H137"/>
+
+    <path d="M80 48L112 80L80 112L48 80Z"/>
+
+    <path d="M64 64H96V96H64Z"/>
+
+    <path d="M64 48V64H48
+             M96 48V64H112
+             M112 96H96V112
+             M48 96H64V112"/>
+
+  </g>
+
+  <circle cx="80" cy="80" r="6" fill="#d8bd80"/>
+
+</svg>
