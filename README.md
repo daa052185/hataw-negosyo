@@ -41,6 +41,26 @@ their businesses.
 
 ## Business Application Directory
 
+
+### Hataw Negosyo Month End Accounting Hustle
+
+A free collection of simplified accounting report
+templates designed to help busy small business owners
+organize monthly financial information and prepare
+essential supporting reports for their CPA.
+
+Features include:
+
+- 13 essential accounting report templates
+- Professional accounting terminology
+- Automatic report calculations
+- Nevada-specific accounting preparation
+- Printable reports and CSV exports
+- Consolidated monthly CPA report packages
+
+[Launch Application](https://daa052185.github.io/hataw-negosyo-month-end/)
+
+
 ### Hataw Payroll Solutions
 
 Payroll planning and wage calculation assistance for
