@@ -9,6 +9,38 @@
 const tools = [
 
   {
+    id: "monthend",
+    name: "Hataw Negosyo Month End Accounting Hustle",
+    category: "finance",
+    url: "https://daa052185.github.io/hataw-negosyo-month-end/",
+    icon: "operations",
+
+    en: {
+      description: "Simplify month-end accounting preparation with free, easy-to-use report templates designed for busy small business owners without accounting experience.",
+
+      features: [
+        "13 essential accounting report templates",
+        "Automatic calculations and report generation",
+        "Nevada-specific accounting preparation",
+        "Printable PDF and CSV reports",
+        "Monthly CPA report packages"
+      ]
+    },
+
+    fil: {
+      description: "Padaliin ang paghahanda ng buwanang accounting reports gamit ang mga libreng template para sa mga abalang may-ari ng maliliit na negosyo.",
+
+      features: [
+        "13 mahahalagang accounting report templates",
+        "Awtomatikong pagkalkula at paggawa ng ulat",
+        "Gabay sa paghahanda ng accounting sa Nevada",
+        "Mga ulat na PDF at CSV",
+        "Buwanang report package para sa CPA"
+      ]
+    }
+  },
+
+  {
     id: "payroll",
     name: "Hataw Payroll Solutions",
     category: "finance",
