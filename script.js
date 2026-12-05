@@ -12,7 +12,7 @@ const tools = [
     id: "monthend",
     name: "Hataw Negosyo Month End Accounting Hustle",
     category: "finance",
-    url: "https://daa052185.github.io/hataw-negosyo-month-end/",
+    url: "https://daa052185.github.io/hataw-negosyo-monthendaccounting/",
     icon: "operations",
 
     en: {
