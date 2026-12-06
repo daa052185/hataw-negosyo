@@ -676,12 +676,17 @@ function applyLanguage() {
 
   });
 
-  category.setAttribute(
-    "aria-label",
-    language === "fil"
-      ? "Pumili ng kategorya"
-      : "Filter by category"
-  );
+  category.setAttribute("aria-label", t.filterLabel);
+
+languageSelect.setAttribute(
+  "aria-label",
+  t.languageLabel
+);
+
+document.querySelector("nav").setAttribute(
+  "aria-label",
+  t.navigationLabel
+);
 
   renderTools();
 
