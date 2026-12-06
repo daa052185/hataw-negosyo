@@ -27,6 +27,52 @@
 
 html {
   scroll-behavior: smooth;
+
+/* MULTILINGUAL SUPPORT */
+
+html[lang="zh-CN"] body {
+  font-family: "DM Sans", "Microsoft YaHei",
+    "PingFang SC", "Noto Sans SC", sans-serif;
+}
+
+html[lang="zh-TW"] body {
+  font-family: "DM Sans", "Microsoft JhengHei",
+    "PingFang TC", "Noto Sans TC", sans-serif;
+}
+
+html[lang="zh-CN"] h1,
+html[lang="zh-CN"] h2,
+html[lang="zh-CN"] h3,
+html[lang="zh-TW"] h1,
+html[lang="zh-TW"] h2,
+html[lang="zh-TW"] h3 {
+  font-family: inherit;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+
+#language {
+  min-width: 115px;
+  max-width: 100%;
+  cursor: pointer;
+}
+
+.navigation nav {
+  flex-wrap: wrap;
+}
+
+.tool-card,
+.stat,
+.hero-content {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  #language {
+    font-size: 14px;
+  }
+}
   scroll-padding-top: 110px;
 }
 
