@@ -697,7 +697,10 @@ category.addEventListener("change", renderTools);
 
 languageSelect.addEventListener("change", () => {
 
-  language = languageSelect.value === "fil" ? "fil" : "en";
+  language = Object.hasOwn(
+  translations,
+  languageSelect.value
+) ? languageSelect.value : "en";
 
   try {
 
