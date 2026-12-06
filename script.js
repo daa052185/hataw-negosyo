@@ -399,7 +399,38 @@ const translations = {
   }
 
 };
+/* ADD MULTILINGUAL SUPPORT */
 
+Object.assign(translations, extraTranslations);
+
+Object.assign(translations.en, {
+  motto: "GROW · THRIVE · PROSPER",
+  skip: "Skip to business tools",
+  filterLabel: "Filter by category",
+  languageLabel: "Select language",
+  navigationLabel: "Main navigation"
+});
+
+Object.assign(translations.fil, {
+  motto: "UMUNLAD · UMASENSO · MAGTAGUMPAY",
+  skip: "Pumunta sa mga kasangkapan",
+  filterLabel: "Pumili ng kategorya",
+  languageLabel: "Pumili ng wika",
+  navigationLabel: "Pangunahing nabigasyon"
+});
+
+tools.forEach(tool => {
+  const localized = extraToolTranslations[tool.id];
+
+  if (!localized) return;
+
+  Object.entries(localized).forEach(([lang, content]) => {
+    tool[lang] = {
+      description: content[0],
+      features: content.slice(1)
+    };
+  });
+});
 /* ========================================
    INITIALIZE WEBSITE
    ======================================== */
@@ -422,9 +453,9 @@ try {
     "hataw-hub-language"
   );
 
-  if (savedLanguage === "en" || savedLanguage === "fil") {
-    language = savedLanguage;
-  }
+  if (Object.hasOwn(translations, savedLanguage)) {
+  language = savedLanguage;
+}
 
 } catch (error) {
 
@@ -442,7 +473,7 @@ function createCard(tool) {
 
   const t = translations[language];
 
-  const content = tool[language];
+  const content = tool[language] || tool.en;
 
   const card = document.createElement("article");
 
@@ -555,20 +586,18 @@ function renderTools() {
   const filtered = tools.filter(tool => {
 
     const searchableText = [
+  tool.name,
+  t[tool.category],
 
-      tool.name,
+  ...Object.keys(translations).flatMap(lang => {
+    const content = tool[lang];
 
-      t[tool.category],
+    return content
+      ? [content.description, ...content.features]
+      : [];
+  })
 
-      tool.en.description,
-
-      tool.fil.description,
-
-      ...tool.en.features,
-
-      ...tool.fil.features
-
-    ].join(" ").toLowerCase();
+].join(" ").toLowerCase();
 
     const matchesSearch = searchableText.includes(query);
 
